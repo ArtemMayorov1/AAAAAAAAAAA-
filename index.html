@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Cat Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="stats">
+            <div>Монеты: <span id="balance">0</span></div>
+            <div class="energy-container">
+                <div id="energy-bar"></div>
+                <span id="energy-text">100/100</span>
+            </div>
+        </div>
+
+        <!-- Центральная область клика -->
+        <div id="click-area">
+            <img id="active-cat" src="cat_default.png" alt="Кот">
+        </div>
+
+        <div id="shop">
+            <h3>Магазин котов</h3>
+            <div id="shop-items"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
